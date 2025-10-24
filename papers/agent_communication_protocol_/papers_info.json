@@ -1,0 +1,65 @@
+{
+  "2505.02279v2": {
+    "title": "A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",
+    "authors": [
+      "Abul Ehtesham",
+      "Aditi Singh",
+      "Gaurav Kumar Gupta",
+      "Saket Kumar"
+    ],
+    "summary": "Large language model powered autonomous agents demand robust, standardized\nprotocols to integrate tools, share contextual data, and coordinate tasks\nacross heterogeneous systems. Ad-hoc integrations are difficult to scale,\nsecure, and generalize across domains. This survey examines four emerging agent\ncommunication protocols: Model Context Protocol (MCP), Agent Communication\nProtocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol\n(ANP), each addressing interoperability in deployment contexts. MCP provides a\nJSON-RPC client-server interface for secure tool invocation and typed data\nexchange. ACP defines a general-purpose communication protocol over RESTful\nHTTP, supporting MIME-typed multipart messages and synchronous and asynchronous\ninteractions. Its lightweight and runtime-independent design enables scalable\nagent invocation, while features like session management, message routing, and\nintegration with role-based and decentralized identifiers (DIDs). A2A enables\npeer-to-peer task delegation using capability-based Agent Cards, supporting\nsecure and scalable collaboration across enterprise agent workflows. ANP\nsupports open network agent discovery and secure collaboration using W3C\ndecentralized identifiers DIDs and JSON-LD graphs. The protocols are compared\nacross multiple dimensions, including interaction modes, discovery mechanisms,\ncommunication patterns, and security models. Based on the comparative analysis,\na phased adoption roadmap is proposed: beginning with MCP for tool access,\nfollowed by ACP for structured, multimodal messaging session-aware interaction\nand both online and offline agent discovery across scalable, HTTP-based\ndeployments A2A for collaborative task execution, and extending to ANP for\ndecentralized agent marketplaces. This work provides a comprehensive foundation\nfor designing secure, interoperable, and scalable ecosystems of LLM-powered\nagents.",
+    "pdf_url": "http://arxiv.org/pdf/2505.02279v2",
+    "published": "2025-05-04"
+  },
+  "2508.00007v1": {
+    "title": "Agent Network Protocol Technical White Paper",
+    "authors": [
+      "Gaowei Chang",
+      "Eidan Lin",
+      "Chengxuan Yuan",
+      "Rizhao Cai",
+      "Binbin Chen",
+      "Xuan Xie",
+      "Yin Zhang"
+    ],
+    "summary": "With the development of large models and autonomous decision-making AI,\nagents are rapidly becoming the new entities of the internet, following mobile\napps. However, existing internet infrastructure is primarily designed for human\ninteraction, creating data silos, unfriendly interfaces, and high collaboration\ncosts among agents, making it difficult to support the needs for large-scale\nagent interconnection and collaboration. The internet is undergoing a profound\ntransformation, showing four core trends: agents replacing traditional\nsoftware, universal agent interconnection, native protocol-based connections,\nand autonomous agent organization and collaboration. To align with these\ntrends, Agent Network Protocol (ANP) proposes a new generation of communication\nprotocols for the Agentic Web. ANP adheres to AI-native design, maintains\ncompatibility with existing internet protocols, adopts a modular composable\narchitecture, follows minimalist yet extensible principles, and enables rapid\ndeployment based on existing infrastructure. Through a three-layer protocol\nsystem--identity and encrypted communication layer, meta-protocol negotiation\nlayer, and application protocol layer--ANP. systematically solves the problems\nof agent identity authentication, dynamic negotiation, and capability discovery\ninteroperability.",
+    "pdf_url": "http://arxiv.org/pdf/2508.00007v1",
+    "published": "2025-07-18"
+  },
+  "2508.15819v1": {
+    "title": "Agent Communications toward Agentic AI at Edge -- A Case Study of the Agent2Agent Protocol",
+    "authors": [
+      "Qiang Duan",
+      "Zhihui Lu"
+    ],
+    "summary": "The current evolution of artificial intelligence introduces a paradigm shift\ntoward agentic AI built upon multi-agent systems (MAS). Agent communications\nserve as a key to effective agent interactions in MAS and thus have a\nsignificant impact on the performance of agentic AI applications. The recent\nresearch on agent communications has made exciting rapid progress that leads to\na variety of protocol designs, among which the Agent2Agent (A2A) protocol is\nconsidered the most representative one. Simultaneously, the rise of edge\nintelligence is expected to enable agentic AI at the network edge. However, the\ncurrent agent communication protocols are designed without sufficient\nconsideration of the special challenges of edge computing, and their\neffectiveness in the edge environment is largely unexamined. In this paper, we\nattempt to assess the abilities of agent communication technologies to face the\nchallenges of edge computing using the A2A protocol as a representative case.\nWe first discuss the core functionalities of agent communications, present a\nlandscape of agent communication protocols, and identify the main challenges\nintroduced by edge computing. Then, we conduct a case study on the A2A protocol\nto examine the key technologies leveraged in the protocol for their\neffectiveness in meeting the requirements of agent communications in edge\ncomputing. Based on the insights obtained from this assessment, we identify\nopen issues in the current agent communication technologies and discuss\ndirections for future research to address these issues.",
+    "pdf_url": "http://arxiv.org/pdf/2508.15819v1",
+    "published": "2025-08-17"
+  },
+  "1911.06992v2": {
+    "title": "Learning Efficient Multi-agent Communication: An Information Bottleneck Approach",
+    "authors": [
+      "Rundong Wang",
+      "Xu He",
+      "Runsheng Yu",
+      "Wei Qiu",
+      "Bo An",
+      "Zinovi Rabinovich"
+    ],
+    "summary": "We consider the problem of the limited-bandwidth communication for\nmulti-agent reinforcement learning, where agents cooperate with the assistance\nof a communication protocol and a scheduler. The protocol and scheduler jointly\ndetermine which agent is communicating what message and to whom. Under the\nlimited bandwidth constraint, a communication protocol is required to generate\ninformative messages. Meanwhile, an unnecessary communication connection should\nnot be established because it occupies limited resources in vain. In this\npaper, we develop an Informative Multi-Agent Communication (IMAC) method to\nlearn efficient communication protocols as well as scheduling. First, from the\nperspective of communication theory, we prove that the limited bandwidth\nconstraint requires low-entropy messages throughout the transmission. Then\ninspired by the information bottleneck principle, we learn a valuable and\ncompact communication protocol and a weight-based scheduler. To demonstrate the\nefficiency of our method, we conduct extensive experiments in various\ncooperative and competitive multi-agent tasks with different numbers of agents\nand different bandwidths. We show that IMAC converges faster and leads to\nefficient communication among agents under the limited bandwidth as compared to\nmany baseline methods.",
+    "pdf_url": "http://arxiv.org/pdf/1911.06992v2",
+    "published": "2019-11-16"
+  },
+  "2302.12515v2": {
+    "title": "AC2C: Adaptively Controlled Two-Hop Communication for Multi-Agent Reinforcement Learning",
+    "authors": [
+      "Xuefeng Wang",
+      "Xinran Li",
+      "Jiawei Shao",
+      "Jun Zhang"
+    ],
+    "summary": "Learning communication strategies in cooperative multi-agent reinforcement\nlearning (MARL) has recently attracted intensive attention. Early studies\ntypically assumed a fully-connected communication topology among agents, which\ninduces high communication costs and may not be feasible. Some recent works\nhave developed adaptive communication strategies to reduce communication\noverhead, but these methods cannot effectively obtain valuable information from\nagents that are beyond the communication range. In this paper, we consider a\nrealistic communication model where each agent has a limited communication\nrange, and the communication topology dynamically changes. To facilitate\neffective agent communication, we propose a novel communication protocol called\nAdaptively Controlled Two-Hop Communication (AC2C). After an initial local\ncommunication round, AC2C employs an adaptive two-hop communication strategy to\nenable long-range information exchange among agents to boost performance, which\nis implemented by a communication controller. This controller determines\nwhether each agent should ask for two-hop messages and thus helps to reduce the\ncommunication overhead during distributed execution. We evaluate AC2C on three\ncooperative multi-agent tasks, and the experimental results show that it\noutperforms relevant baselines with lower communication costs.",
+    "pdf_url": "http://arxiv.org/pdf/2302.12515v2",
+    "published": "2023-02-24"
+  }
+}
